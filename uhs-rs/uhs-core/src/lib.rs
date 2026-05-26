@@ -101,7 +101,7 @@ impl Default for Paths {
 impl Paths {
     pub fn new() -> Self {
         let home = dirs::home_dir().expect("Could not find home directory");
-        let project_root = PathBuf::from("/home/c1ph3r/universal-hypr-shell");
+        let project_root = home.join(".config/uhs");
         
         Paths {
             project_root: project_root.clone(),
@@ -113,6 +113,14 @@ impl Paths {
             hypr_dir: home.join(".config/hypr"),
             hypr_generated_dir: home.join(".config/hypr/generated"),
         }
+    }
+
+    pub fn ensure_dirs(&self) -> std::io::Result<()> {
+        fs::create_dir_all(&self.backends_dir)?;
+        fs::create_dir_all(&self.themes_dir)?;
+        fs::create_dir_all(&self.generated_dir)?;
+        fs::create_dir_all(&self.hypr_generated_dir)?;
+        Ok(())
     }
 }
 
@@ -242,7 +250,7 @@ pub fn render_command(cmd: &str, paths: &Paths, backend: &Backend, theme: &Theme
 }
 
 pub fn run_shell(cmd: &str) -> std::process::Output {
-    Command::new("zsh")
+    Command::new("sh")
         .arg("-c")
         .arg(cmd)
         .output()

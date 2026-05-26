@@ -9,7 +9,7 @@ use uhs_core::*;
 // SCALE FACTOR: 0.625 (900/1440)
 const CANVAS_WIDTH: i32 = 900;
 const CANVAS_HEIGHT: i32 = 600;
-const ASSETS_PATH: &str = "/vault/Projects/shell/uhs-rs/uhs-gui/src/images/svgs";
+const ASSETS_PATH: &str = "/home/harry/Projects/shell/uhs-rs/uhs-gui/src/images/svgs";
 
 fn main() {
     let application = adw::Application::builder()
@@ -25,7 +25,7 @@ fn get_svg(name: &str) -> String {
 }
 
 fn get_preview_path(backend: &str) -> Option<String> {
-    let path = format!("/vault/Projects/shell/uhs-rs/uhs-gui/src/Preview/{}.png", backend);
+    let path = format!("/home/harry/Projects/shell/uhs-rs/uhs-gui/src/Preview/{}.png", backend);
     if std::path::Path::new(&path).exists() {
         Some(path)
     } else {
@@ -130,6 +130,7 @@ fn build_ui(app: &adw::Application) {
     let menu_title = gtk::Label::builder().label("UHS SETTINGS").css_classes(["menu-title"]).build();
     let credits = gtk::Label::new(Some("Created by c1ph3r-1337\nRust Core v1.0"));
     credits.add_css_class("credits");
+    credits.set_justify(gtk::Justification::Center);
     let revert_btn = gtk::Button::with_label("REVERT TO LAST THEME");
     revert_btn.add_css_class("revert-action");
     let close_menu_btn = gtk::Button::with_label("CLOSE");
@@ -233,7 +234,6 @@ fn build_ui(app: &adw::Application) {
 
         .rounded-preview {
             border-radius: 48px;
-            overflow: hidden;
             background: none; 
         }
         .rounded-preview image {
@@ -255,7 +255,7 @@ fn build_ui(app: &adw::Application) {
             box-shadow: 0 0 80px rgba(0,0,0,0.6);
         }
         .menu-title { font-size: 28px; font-weight: 900; color: #d2851d; }
-        .credits { font-size: 18px; color: #5c3d1e; font-weight: bold; text-align: center; }
+        .credits { font-size: 18px; color: #5c3d1e; font-weight: bold; }
         .revert-action {
             background: #f38ba8; color: white; padding: 10px 20px; border-radius: 20px;
             font-weight: 900; border: none; margin-top: 15px;

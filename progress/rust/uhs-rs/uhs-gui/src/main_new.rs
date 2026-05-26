@@ -8,7 +8,7 @@ use uhs_core::*;
 
 const CANVAS_WIDTH: i32 = 900;
 const CANVAS_HEIGHT: i32 = 600;
-const ASSETS_PATH: &str = "/vault/Projects/shell/uhs-rs/uhs-gui/src/images";
+const ASSETS_PATH: &str = "/home/harry/Projects/shell/uhs-rs/uhs-gui/src/images";
 
 fn main() {
     let application = adw::Application::builder()
@@ -24,7 +24,7 @@ fn get_asset(name: &str) -> String {
 }
 
 fn get_preview_path(backend: &str) -> Option<String> {
-    let path = format!("/vault/Projects/shell/uhs-rs/uhs-gui/src/Preview/{}.png", backend);
+    let path = format!("/home/harry/Projects/shell/uhs-rs/uhs-gui/src/Preview/{}.png", backend);
     if std::path::Path::new(&path).exists() {
         Some(path)
     } else {

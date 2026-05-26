@@ -1,11 +1,12 @@
 # Current State (Rust Final - Beach Edition)
 
-The Rust implementation has been finalized with a highly stylized "Atomic SVG" interface.
+The Rust implementation has been finalized and integrated with the local system environment.
 
 ## Completed Features
 - **Core Orchestration (`uhs-core`):**
     - High-performance theme switching with native `sysinfo` process management.
     - Intelligent conflict resolution and multi-format artifact generation.
+    - **Dynamic Path Resolution**: Replaced hardcoded paths with user-specific `~/.config/uhs` root.
 - **Atomic GUI (`uhs-gui`):**
     - **Atomic SVG Assembly**: UI is built live from individual component SVGs (`border`, `shell`, `menu`, etc.) for maximum flexibility.
     - **Dynamic Animations**: Implemented 0.85x "zoom out" feedback on all button clicks via CSS transitions.
@@ -14,6 +15,9 @@ The Rust implementation has been finalized with a highly stylized "Atomic SVG" i
     - **Command Center Menu**: Fully functional ESC-triggered overlay with Revert and Credits.
 - **Full CLI (`uhs-cli`):** 
     - Stable binary with all commands implemented and verified.
+- **System Integration:**
+    - **Illogical Impulse (End4)**: Full backend support for the `ii` Quickshell stack.
+    - **Noctalia**: Full backend support for the `noctalia-shell` (Quickshell-based).
 
 ## Technical Improvements
 - **Optimized UI Loop**: Eliminated RefCell panics for a perfectly stable user experience.
@@ -22,3 +26,4 @@ The Rust implementation has been finalized with a highly stylized "Atomic SVG" i
 
 ## Authors
 - Developed by **c1ph3r-1337**
+- Integrated by **harry**

@@ -9,6 +9,10 @@
 - [x] **Dynamic Feedback:** Implemented zoom-out animations for interactive elements.
 - [x] **Integrated Previews:** High-quality 320px rounded previews.
 - [x] **Command Center Menu:** Functional ESC-controlled overlay with Revert/Credits.
+- [x] **Path De-hardcoding:** Migrated from absolute developer paths to dynamic `~/.config/uhs` resolution.
+- [x] **Backend Integration**: Successfully configured 'Illogical Impulse' and 'Noctalia' stacks.
+- [x] **Shell Compatibility**: Fixed panic by switching from `zsh` to `sh` for broader system support.
+- [x] **GTK CSS Cleanup**: Resolved GTK4 parser warnings by removing non-standard CSS properties.
 
 ## Medium Priority
 - [x] **Warning Cleanup:** Achieved a zero-warning build state.

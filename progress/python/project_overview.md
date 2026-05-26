@@ -1,5 +1,8 @@
 # Project Overview: Universal Hypr Shell (UHS)
 
+> [!CAUTION]
+> **DEPRECATED**: This Python implementation has been replaced by the Rust version located in `uhs-rs/`. Please refer to `progress/rust/` for current documentation.
+
 Universal Hypr Shell is a local orchestration layer designed for switching entire Hyprland shell backends dynamically without requiring a logout.
 
 ## Core Purpose
