@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "uhs-core",
+    "uhs-cli",
+    "uhs-gui",
+]
+resolver = "2"
