@@ -1,0 +1,12 @@
+/vault/Projects/shell/uhs-rs/target/debug/deps/which-efb25492b9afb32e.d: /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/lib.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/checker.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/error.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/finder.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/helper.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/sys.rs
+
+/vault/Projects/shell/uhs-rs/target/debug/deps/libwhich-efb25492b9afb32e.rlib: /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/lib.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/checker.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/error.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/finder.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/helper.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/sys.rs
+
+/vault/Projects/shell/uhs-rs/target/debug/deps/libwhich-efb25492b9afb32e.rmeta: /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/lib.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/checker.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/error.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/finder.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/helper.rs /home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/sys.rs
+
+/home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/lib.rs:
+/home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/checker.rs:
+/home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/error.rs:
+/home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/finder.rs:
+/home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/helper.rs:
+/home/c1ph3r/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/which-8.0.2/src/sys.rs:
